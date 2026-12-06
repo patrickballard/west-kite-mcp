@@ -2,6 +2,8 @@
 
 # West Kite MCP server
 
+[![West Kite MCP server on AI Agents Listing](https://aiagentslisting.com/west-kite-mcp-server/badge.svg?claim=c89c7fd2a0d035c435d2144c4a9b3b5d)](https://aiagentslisting.com/mcp/west-kite-mcp-server)
+
 **The data API for the physical world.**
 
 West Kite is the data API for the physical world, giving people and AI agents the information they need to understand any location, property or piece of infrastructure. From land, buildings and ownership to energy, transport, environmental risks and economic activity, West Kite brings thousands of fragmented data sources together through a single API and MCP server. Across industries including real estate, construction, energy, infrastructure, finance and insurance, teams use West Kite to identify opportunities, evaluate sites, assess risks, understand markets and make better decisions about the physical world. West Kite provides nationwide US coverage, drawing on over 13,000 data sources, with every fact traceable to its original source.
